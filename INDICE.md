@@ -4,10 +4,10 @@
 
 [← Índice central](https://github.com/Kelisei/facultad#plan-2021) · [README del repo](README.md)
 
-## Contenido del repo
+## Prácticas
 
-- `Practica 2/` — ejercicios 1 a 5 y parte 2
-- `Practica 4/` — enunciado y resolución
+- [Práctica 2](Practica%202/) — ejercicios 1 a 5 y parte 2.
+- [Práctica 4](Practica%204/) — enunciado y resolución.
 
 ## Correlativas
 
